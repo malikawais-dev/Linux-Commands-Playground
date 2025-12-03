@@ -1,0 +1,32 @@
+[
+{
+"command": "ls",
+"description": "List files and directories",
+"example": "ls -l",
+"fake_output": "file1.txt file2.txt folder/"
+},
+{
+"command": "cd",
+"description": "Change directory",
+"example": "cd /home/user",
+"fake_output": "(no output)"
+},
+{
+"command": "mkdir",
+"description": "Create a new directory",
+"example": "mkdir myfolder",
+"fake_output": "(folder created)"
+},
+{
+"command": "pwd",
+"description": "Print working directory",
+"example": "pwd",
+"fake_output": "/home/user"
+},
+{
+"command": "rm",
+"description": "Remove files",
+"example": "rm file.txt",
+"fake_output": "(file removed)"
+}
+]
