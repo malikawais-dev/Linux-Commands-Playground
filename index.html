@@ -1,35 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Linux Commands Playground</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Commands Playground</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-<h1>🐧 Linux Commands Playground</h1>
-<p>Learn and test Linux commands interactively</p>
-</header>
 
+    <h1>Linux Commands Playground</h1>
 
-<section class="search-section">
-<input type="text" id="search" placeholder="Search commands (e.g., ls, cd, mkdir)...">
-</section>
+    <!-- Search Section -->
+    <div class="search-container">
+        <input id="searchBox" type="text" placeholder="Search Linux commands...">
+    </div>
 
+    <!-- Results -->
+    <div id="results"></div>
 
-<section class="container">
-<div class="commands-list" id="commandsList"></div>
+    <h2>Terminal Simulator</h2>
 
+    <!-- Terminal -->
+    <div class="terminal">
+        <div id="terminalOutput"></div>
+        <input id="terminalInput" type="text" placeholder="Type a command and press Enter...">
+    </div>
 
-<div class="terminal">
-<h2>Terminal Simulator</h2>
-<div id="terminalOutput" class="terminal-output"></div>
-<input type="text" id="terminalInput" placeholder="Type a command...">
-</div>
-</section>
-
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
