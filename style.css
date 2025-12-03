@@ -1,0 +1,76 @@
+body {
+margin: 0;
+font-family: Arial;
+background: #0f0f0f;
+color: white;
+}
+header {
+text-align: center;
+padding: 30px;
+background: #1f1f1f;
+border-bottom: 2px solid #444;
+}
+
+
+.container {
+display: flex;
+padding: 20px;
+gap: 20px;
+}
+
+
+.commands-list {
+width: 40%;
+background: #1a1a1a;
+padding: 15px;
+border-radius: 10px;
+height: 80vh;
+overflow-y: scroll;
+}
+
+
+.command-box {
+background: #222;
+padding: 12px;
+border-radius: 8px;
+margin-bottom: 10px;
+border-left: 4px solid #4caf50;
+}
+
+
+.terminal {
+width: 60%;
+background: black;
+padding: 15px;
+border-radius: 10px;
+}
+
+
+.terminal-output {
+background: #111;
+height: 70vh;
+padding: 10px;
+overflow-y: scroll;
+border-radius: 5px;
+margin-bottom: 10px;
+font-family: monospace;
+}
+
+
+#terminalInput {
+width: 100%;
+padding: 10px;
+border: none;
+outline: none;
+border-radius: 5px;
+}
+
+
+#search {
+width: 60%;
+display: block;
+margin: 20px auto;
+padding: 12px;
+border-radius: 8px;
+border: none;
+}
